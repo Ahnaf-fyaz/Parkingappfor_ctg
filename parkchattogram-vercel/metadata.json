@@ -1,6 +1,0 @@
-{
-  "name": "ParkChattogram",
-  "description": "Smart parking rental marketplace for Chattogram, Bangladesh with real-time slot reservation, owner management, and full relational SQL analytics.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
